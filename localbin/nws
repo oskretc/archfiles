@@ -1,0 +1,29 @@
+
+#!/usr/bin/env bash
+set -euo pipefail
+
+# 1. Get the workspace name (from argument or launcher prompt)
+WS_NAME="${1:-}"
+if [ -z "$WS_NAME" ]; then
+    # Uses fuzzel (or swap for rofi/wofi/dmenu)
+    WS_NAME=$(vicinae dmenu --placeholder="Workspace name: " </dev/null || true)
+fi
+
+[ -z "$WS_NAME" ] && exit 0
+
+# Check if a workspace with this name already exists on the focused output
+EXISTS=$(niri msg -j workspaces | jq -r --arg name "$WS_NAME" 'any(.[]; .name == $name)')
+
+if [ "$EXISTS" = "true" ]; then
+    niri msg action focus-workspace "$WS_NAME"
+else
+    # Jump to the trailing empty workspace at the bottom and name it
+    niri msg action focus-workspace 99
+    niri msg action set-workspace-name "$WS_NAME"
+fi
+
+# Give niri a brief moment to settle focus before spawning
+sleep 0.1
+# 3. Launch your terminal and browser on the newly focused workspace
+niri msg action spawn -- google-chrome-stable
+niri msg action spawn -- wezterm

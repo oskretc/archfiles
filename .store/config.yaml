@@ -85,6 +85,8 @@ stores:
             - svnup
             - yazi-picker_mdide.sh
             - helix-leaf-syncline.sh
+            - nws
+            - niri_togglesize.sh
 
     niri:
         target: ~/.config/niri

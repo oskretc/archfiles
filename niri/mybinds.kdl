@@ -19,6 +19,7 @@ binds {
     Mod+Return hotkey-overlay-title="Open Terminal" { spawn "wezterm"; }
     // Mod+Return hotkey-overlay-title="Open Terminal" { spawn "kitty"; }
     Mod+e hotkey-overlay-title="Open Terminal" { spawn "nautilus"; }
+    Alt+Shift+t hotkey-overlay-title="Toggle width" { spawn "niri_togglesize.sh"; }
 
     // monitors
     // workspaces
