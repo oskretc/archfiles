@@ -269,3 +269,10 @@ for m in hxins hxnor; do
 	bindkey -M $m '^l' zhm_intelli_variable
 	bindkey -M $m '^x' zhm_intelli_fix
 done
+
+# bun completions
+[ -s "/home/osto/.bun/_bun" ] && source "/home/osto/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"
