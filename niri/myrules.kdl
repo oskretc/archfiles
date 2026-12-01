@@ -3,6 +3,13 @@
 window-rule {
     open-maximized true
 }
+window-rule {
+    match app-id="^openlogi-action-ring$"
+    open-maximized false
+    open-floating true
+    
+
+}
 // @id=wr_1778144979453654191 @name=wlfreerdp
 window-rule {
     match app-id="^wlfreerdp$"

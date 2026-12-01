@@ -156,7 +156,7 @@ fzf_second() {
 
     # Only open helix if a file was actually selected (variable is not empty)
     if [[ -n "$file" ]]; then
-        treemd "$file"
+        mdd "$file"
     fi
 }
 . "$HOME/.atuin/bin/env"
