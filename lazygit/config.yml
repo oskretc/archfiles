@@ -1,3 +1,9 @@
+os:
+  edit: 'ms {{filename}}'
+  editAtLine: 'ms --line={{line}} {{filename}}'
+  editAtLineAndWait: 'ms --block --line={{line}} {{filename}}'
+  editInTerminal: true
+  openDirInEditor: 'ms {{dir}}'
 git:
   diffRenderers:
     - colorArg: always

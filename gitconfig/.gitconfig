@@ -5,6 +5,7 @@
 	helper = store
 [core]
     pager = delta
+	editor = ms
 
 [interactive]
     diffFilter = delta --color-only
@@ -25,5 +26,6 @@
     colorMoved = default
 [safe]
 	directory = /mnt/u2config
+	directory = *
 [init]
 	defaultBranch = main
