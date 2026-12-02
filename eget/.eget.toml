@@ -1,6 +1,12 @@
 [global]
 target = "~/.local/bin"
 
+["jesseduffield/lazygit"]
+upgrade_only = false
+show_hash = true
+asset_filters = ["x86_64", ".tar.gz", "^.tar.gz.sha"]
+# target = "~/.local/bin/micro"
+
 ["zyedidia/micro"]
 upgrade_only = false
 show_hash = true
