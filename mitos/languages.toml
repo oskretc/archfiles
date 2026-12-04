@@ -39,6 +39,7 @@ command = "lemminx"
 command = "${HOME}/tmp/omnisharp/OmniSharp"
 args = ["--languageserver"]
 
+# https://github.com/sqls-server/sqls
 [language-server.sqls]
 command = "sqls"
 # args = ["-t", "-l", "${HOME}/tmp/sqls.log"]

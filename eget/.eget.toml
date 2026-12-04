@@ -1,6 +1,11 @@
 [global]
 target = "~/.local/bin"
 
+["sqls-server/sqls"]
+upgrade_only = false
+show_hash = true
+asset_filters = [".zip", "^.tar.gz.sha"]
+
 ["jesseduffield/lazygit"]
 upgrade_only = false
 show_hash = true
