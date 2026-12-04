@@ -3,10 +3,33 @@
 // Check the wiki for a full description of the configuration:
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Introduction
 include "myws.kdl"
-
-config-notification {
-    disable-failed
+output "Philips Consumer Electronics Company 34B2U6603 UK02621020285" {
+    mode "3440x1440@60.001"
+    // position x=1080 y=0 //when scale 1
+    position x=1440 y=400
+    
 }
+output "Dell Inc. DELL P2422HE J0L7WP3" {
+    mode "1920x1080@60.000"
+
+    scale 0.75
+
+    transform "270"
+    // position x=4520 y=0  //when scale 1
+    position x=4880 y=0
+}
+output "Dell Inc. DELL P2422H 3JGGYK3" {
+    mode "1920x1080@60.000"
+
+    // scale 1.0
+    scale 0.75
+
+    transform "90"
+    position x=0 y=0
+}
+// config-notification {
+//     disable-failed
+// }
 // Outputs from existing configuration
 
 // output "DP-1" {
@@ -323,4 +346,4 @@ binds {
 }
 
 // // Monique monitor configuration
-include optional=true "monitors.kdl"
+include "monitors.kdl" optional=true
