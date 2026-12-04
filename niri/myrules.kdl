@@ -1,14 +1,12 @@
 
 // Custom window rules
 window-rule {
-    open-maximized true
+    open-maximized false
 }
 window-rule {
     match app-id="^openlogi-action-ring$"
     open-maximized false
     open-floating true
-    
-
 }
 // @id=wr_1778144979453654191 @name=wlfreerdp
 window-rule {
