@@ -164,7 +164,7 @@ s = "snippet_picker"
 x = { label = "File outline", command = ":insert-output %sh_interactive{makeselector.sh}" }
 j = { label = "Just chooser", command = ":sh %sh_interactive{just --choose}" }
 
-m = [":noop %sh_interactive{lazygit}"]
+m = { label = "lazygit", command = [":noop %sh_interactive{lazygit}"] }
 
 [keys.normal.";".c]
 label = "Configuration"
