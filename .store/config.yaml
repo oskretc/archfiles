@@ -74,14 +74,21 @@ stores:
             - snippets/go.json
             - snippets/markdown.json
     niri:
-        target: ~/.config/niri
-        files:
-            - config.kdl
-            - mybinds.kdl
-            - myrules.kdl
-            - myws.kdl
-            - mybinds_noctalia5.kdl
-            - noctalia.kdl
+        targets:
+            - target: ~/.config/niri
+              files:
+                - config.kdl
+                - mybinds.kdl
+                - myrules.kdl
+                - myws.kdl
+                - mybinds_noctalia5.kdl
+                - noctalia.kdl
+            - target: ~/.config/niri
+              files:
+                - monitors_office.kdl
+              when:
+                  hostname: osto-u4
+        
     rio:
         target: ~/.config/rio
         files:
