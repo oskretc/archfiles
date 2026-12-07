@@ -5,8 +5,8 @@
 include "myws.kdl"
 output "Philips Consumer Electronics Company 34B2U6603 UK02621020285" {
     mode "3440x1440@60.001"
-    // position x=1080 y=0 //when scale 1
-    position x=1440 y=400
+    position x=1080 y=300
+    //when scale 1    // position x=1440 y=400
     layout {
         struts {
             left 40
@@ -15,28 +15,31 @@ output "Philips Consumer Electronics Company 34B2U6603 UK02621020285" {
     }
 }
 output "Dell Inc. DELL P2422HE J0L7WP3" {
+    // Right screen
     mode "1920x1080@60.000"
-    scale 0.75
+    scale 1.0
+    // scale 0.75
     transform "270"
-    // position x=4520 y=0  //when scale 1
-    position x=4880 y=0
+    position x=4520 y=0
+ //when scale 1    // position x=4880 y=0
     layout {
         struts {
-            top 400
-            bottom 500
+            top 300
+            bottom 400
         }
     }
 }
 output "Dell Inc. DELL P2422H 3JGGYK3" {
+    // left screen
     mode "1920x1080@60.000"
-    // scale 1.0
-    scale 0.75
+    scale 1.0
+    // scale 0.75
     transform "90"
     position x=0 y=0
     layout {
         struts {
-            top 400
-            bottom 500
+            top 300
+            bottom 400
         }
     }
 }
@@ -352,4 +355,5 @@ binds {
 }
 // // Monique monitor configuration
 include "monitors.kdl" optional=true
+include "monitors_office.kdl" optional=true
 
