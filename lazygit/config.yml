@@ -7,7 +7,7 @@ os:
 git:
   diffRenderers:
     - colorArg: always
-      command: delta --dark --paging=never --syntax-theme base16-256 -s
+      command: delta --{{colorScheme}} --paging=never --syntax-theme base16-256 -s
 keybinding:
   universal:
     prevItem-alt: e

@@ -7,6 +7,13 @@ output "Philips Consumer Electronics Company 34B2U6603 UK02621020285" {
     mode "3440x1440@60.001"
     // position x=1080 y=0 //when scale 1
     position x=1440 y=400
+    layout {
+        struts {
+            left 40
+            right 60
+            
+        }
+    }
     
 }
 output "Dell Inc. DELL P2422HE J0L7WP3" {
@@ -17,6 +24,13 @@ output "Dell Inc. DELL P2422HE J0L7WP3" {
     transform "270"
     // position x=4520 y=0  //when scale 1
     position x=4880 y=0
+    layout {
+        struts {
+            top 400
+            bottom 500
+            
+        }
+    }
 }
 output "Dell Inc. DELL P2422H 3JGGYK3" {
     mode "1920x1080@60.000"
@@ -26,6 +40,14 @@ output "Dell Inc. DELL P2422H 3JGGYK3" {
 
     transform "90"
     position x=0 y=0
+    layout {
+        struts {
+            top 400
+            bottom 500
+            
+        }
+        
+    }
 }
 // config-notification {
 //     disable-failed

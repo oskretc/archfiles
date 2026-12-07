@@ -23,6 +23,9 @@ path = "full"
 [editor.clipboard]
 provider = "wayland"
 
+[editor.scroll]
+smooth = true
+
 [editor.rainbow-brackets]
 enable = true
 
@@ -80,8 +83,8 @@ mode.color = true
 enable = true
 
 [keys.normal]
+"+" = "fold_toggle"
 "Y" = ":clipboard-yank"
-space.n = "buffer_picker"
 "C-g" = [":new", ":insert-output lazygit", ":buffer-close!", ":redraw"]
 
 # for colemak
@@ -117,6 +120,10 @@ C-space = "insert_at_line_end"
 
 S-down = ["extend_to_line_bounds", "delete_selection", "paste_after"]
 S-up = ["extend_to_line_bounds", "delete_selection", "move_line_up", "paste_before"]
+
+[keys.normal.space]
+n = "buffer_picker"
+L = "search_picker_in_current_buffer"
 
 [keys.normal.tab]
 label = "Tab mode"
