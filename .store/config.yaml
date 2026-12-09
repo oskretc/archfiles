@@ -1,4 +1,8 @@
 stores:
+    dbus-1:
+        target: ~/.local/share/dbus-1
+        files:
+            - services/org.freedesktop.FileManager1.service
     atuin:
         target: ~/.config/atuin
         files:

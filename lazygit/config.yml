@@ -1,13 +1,13 @@
 os:
-  edit: 'ms {{filename}}'
-  editAtLine: 'ms --line={{line}} {{filename}}'
-  editAtLineAndWait: 'ms --block --line={{line}} {{filename}}'
+  edit: 'ms {{ filename }}'
+  editAtLine: 'ms --line={{ line }} {{ filename }}'
+  editAtLineAndWait: 'ms --block --line={{ line }} {{ filename }}'
   editInTerminal: true
   openDirInEditor: 'ms {{dir}}'
 git:
   diffRenderers:
     - colorArg: always
-      command: delta --{{colorScheme}} --paging=never --syntax-theme base16-256 -s
+      command: delta --{{ colorScheme }} --paging=never --syntax-theme base16-256 -s
 keybinding:
   universal:
     prevItem-alt: e

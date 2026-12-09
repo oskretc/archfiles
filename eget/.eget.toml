@@ -1,6 +1,12 @@
 [global]
 target = "~/.local/bin"
 
+["rvben/rumdl"]
+upgrade_only = false
+show_hash = true
+asset_filters = ["musl", ".tar.gz", "^.tar.gz.sha"]
+# target = "~/.local/bin/micro"
+
 ["sqls-server/sqls"]
 upgrade_only = false
 show_hash = true
