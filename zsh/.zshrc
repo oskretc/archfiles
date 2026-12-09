@@ -16,6 +16,8 @@ fi
 source "${ZINIT_HOME}/zinit.zsh"
 zinit ice depth=1; zinit light romkatv/powerlevel10k
 
+autoload -Uz compinit
+compinit
 # zinit light zsh-users/zsh-syntax-highlighting
 zinit light zsh-users/zsh-completions
 zinit light zsh-users/zsh-autosuggestions
@@ -28,6 +30,8 @@ zinit snippet OMZP::archlinux
 zinit ice as"program" from"gh-r" pick"zsh-patina-*/zsh-patina" atload'eval "$(zsh-patina activate)" && eval "$(zsh-patina completion)"'
 zinit light michel-kraemer/zsh-patina
 
+# if you _only_ want to install the shell-plugin, do this; otherwise look above for a "everything via zinit" solution
+zinit load atuinsh/atuin
 
 
 # Lines configured by zsh-newuser-install
@@ -54,8 +58,7 @@ zstyle ':completion:*' menu no
 zstyle ":fzf-tab:complete:cd:*" fzf-preview 'ls --color $realpath'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'ls --color $realpath'
 zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
-autoload -Uz compinit
-compinit
+
 zinit cdreplay -q
 # End of lines added by compinstall
 eval "$(fzf --zsh)"
@@ -159,8 +162,7 @@ fzf_second() {
         mdd "$file"
     fi
 }
-. "$HOME/.atuin/bin/env"
-eval "$(atuin init zsh)"
+# eval "$(atuin init zsh)"
 # zoxide, better cd
 eval "$(zoxide init zsh)"
 # eval "$(niri completions zsh)"
