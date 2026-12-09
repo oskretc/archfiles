@@ -129,6 +129,11 @@ config.skip_close_confirmation_for_processes_named = {
 
 config.keys = {
   {
+    key = '0',
+    mods = 'SUPER',
+    action = act.ActivatePaneDirection 'Next',
+  },
+  {
     key = '9',
     mods = 'ALT',
     action = wezterm.action.ShowLauncherArgs { flags = 'FUZZY|TABS' },
