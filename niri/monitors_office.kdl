@@ -3,6 +3,10 @@ output "Philips Consumer Electronics Company 34B2U6603 UK02621020285" {
     position x=1080 y=300
     //when scale 1    // position x=1440 y=400
     layout {
+        always-center-single-column
+        default-column-width {
+            proportion 0.5
+        }
         struts {
             left 40
             right 60
@@ -18,6 +22,10 @@ output "Dell Inc. DELL P2422HE J0L7WP3" {
     position x=4520 y=0
     //when scale 1    // position x=4880 y=0
     layout {
+        always-center-single-column
+        default-column-width {
+            proportion 1.0
+        }
         struts {
             top 300
             bottom 400
@@ -32,6 +40,10 @@ output "Dell Inc. DELL P2422H 3JGGYK3" {
     transform "90"
     position x=0 y=0
     layout {
+        always-center-single-column
+        default-column-width {
+            proportion 1.0
+        }
         struts {
             top 300
             bottom 400
