@@ -8,8 +8,11 @@ theme = "noctalia"
 line-number = "absolute"
 jump-label-alphabet = "ntesirmghdlpuf"
 
-[editor.lsp]
+# [editor.lsp]
 [editor.lsp.code-lenses]
+enable = true
+
+[editor.lsp.inlay-hints]
 enable = true
 
 [editor.spelling]
@@ -35,7 +38,9 @@ layout = ["diagnostics", "spacer", "line-numbers", "spacer", "diff", "spacer", "
 [editor.diagnostics.inline]
 # cursor-line = "error"
 cursor-line = "hint"
-prefix-len = 10
+prefix-len = 1
+max-wrap = 20
+max-diagnostics = 10
 
 other-lines = "warning"
 
