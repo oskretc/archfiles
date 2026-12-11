@@ -1,4 +1,8 @@
 stores:
+    mddog:
+        target: ~/.config/mddog
+        files:
+            - config.toml
     dbus-1:
         target: ~/.local/share/dbus-1
         files:
