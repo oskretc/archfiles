@@ -280,4 +280,3 @@ export BUN_INSTALL="$HOME/.bun"
 export PATH="$BUN_INSTALL/bin:$PATH"
 
 # LifeOS launch command (loads the LifeOS system prompt)
-alias lifeos='bun "/home/osto/.claude/LIFEOS/TOOLS/lifeos.ts" -s "/home/osto/.claude/LIFEOS/LIFEOS_SYSTEM_PROMPT.md"'
