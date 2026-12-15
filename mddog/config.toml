@@ -1,3 +1,5 @@
+copy_on_select = true
+
 [keys]
 line_down = ["n"]
 line_up = ["e"]
@@ -7,3 +9,4 @@ next_match = ["k"]
 prev_match = ["K"]
 next_section = ["N"]
 prev_section = ["E"]
+edit = ["o"]

@@ -14,6 +14,9 @@ binds {
     Mod+N hotkey-overlay-title="Notification Center" {
         spawn-sh "noctalia msg panel-toggle control-center notifications"
     }
+    Mod+Alt+N hotkey-overlay-title="Notification Center" {
+        spawn-sh "noctalia msg panel-toggle noctalia/notes:panel\n"
+    }
     Mod+Comma hotkey-overlay-title="Settings" {
         spawn-sh "noctalia msg settings-toggle"
     }
