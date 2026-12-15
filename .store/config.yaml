@@ -1,12 +1,4 @@
 stores:
-    mddog:
-        target: ~/.config/mddog
-        files:
-            - config.toml
-    dbus-1:
-        target: ~/.local/share/dbus-1
-        files:
-            - services/org.freedesktop.FileManager1.service
     atuin:
         target: ~/.config/atuin
         files:
@@ -15,6 +7,10 @@ stores:
         target: ~/.config/beekeeper-studio
         files:
             - .beekeeper.vimrc
+    dbus-1:
+        target: ~/.local/share/dbus-1
+        files:
+            - services/org.freedesktop.FileManager1.service
     dexo:
         target: ~/.local/share/dexo
         files:
@@ -70,6 +66,10 @@ stores:
             - nws
             - niri_togglesize.sh
             - niri_deletews.sh
+    mddog:
+        target: ~/.config/mddog
+        files:
+            - config.toml
     mitos:
         target: ~/.config/mitos
         files:
@@ -95,8 +95,7 @@ stores:
               files:
                 - monitors_office.kdl
               when:
-                  hostname: osto-u4
-        
+                hostname: osto-u4
     rio:
         target: ~/.config/rio
         files:
@@ -111,7 +110,10 @@ stores:
         target: ~/.config/environment.d
         files:
             - 991-path.conf
-            # - gopass.conf
+    tablecli:
+        target: ~/.config/tablecli
+        files:
+            - settings.toml
     television:
         target: ~/.config/television
         files:

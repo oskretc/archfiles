@@ -1,0 +1,13 @@
+[keys]
+move_left = "m"
+move_down = "n"
+move_up = "e"
+move_right = "i"
+# what m n e i did, now on h j k l
+catalog_menu = "h"  # catalog: m
+new_connection = "k"  # anywhere: n
+find_next = "k"  # editor: n (in the editor, its own key wins)
+edit_connection = "l"  # catalog: e
+edit_cell = "j"  # results: e
+start_typing = "j"  # editor: i
+insert_name = "b"  # catalog: i
